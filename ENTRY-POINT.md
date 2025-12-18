@@ -1,0 +1,3 @@
+This is the "just got here!" SOP.
+
+1. `git fetch` or ask Copilot...
