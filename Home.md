@@ -1,45 +1,35 @@
-# What do I do today?
+# BasinWx: how we work
 
-Six steps. Two minutes. If none of them fits, ask in [Discussions › Q&A](https://github.com/Bingham-Research-Center/ubair-website/discussions/categories/q-a).
+This is the whole wiki. Agent and deployment docs live in [`docs/`](https://github.com/Bingham-Research-Center/ubair-website/tree/dev/docs) in the repo.
 
-## 1. Read the Start-here post
-Open the pinned [**Start here** thread](https://github.com/Bingham-Research-Center/ubair-website/discussions/257). The top of the thread is always the latest post: the day's plan at 07:00 MT and the handover at 14:30 MT.
+## What do I work on?
+- **The beta list:** [v1.6.0 Beta relaunch](https://github.com/Bingham-Research-Center/ubair-website/milestone/5), due Sat 15 Nov 2026. After that, [v2.0.0 Ozone season open](https://github.com/Bingham-Research-Center/ubair-website/milestone/6), due 1 Dec 2026.
+- **Your items:** [issues assigned to you](https://github.com/Bingham-Research-Center/ubair-website/issues/assigned/@me). Nothing assigned? Take an unassigned issue from the beta list in your area and assign yourself.
+- **An idea that is not scheduled** goes in the [Ideas parking lot](https://github.com/Bingham-Research-Center/ubair-website/discussions/342), not a new issue.
 
-## 2. Open your items
-Go to the [Project boards](https://github.com/orgs/Bingham-Research-Center/projects), open **BasinWx Winter 2026/27**, and pick the view **My items**. Anything in **In progress** is yours to continue.
+## How a change reaches the site
+1. Branch from `dev`:
+   ```bash
+   git fetch origin && git checkout -b feature/<you>-<slug> origin/dev
+   ```
+2. Make the change, run `npm test`, push, and open a PR into `dev` that says `Closes #N`.
+3. Copilot reviews the PR automatically. Resolve each thread: fix it, or reply why not.
+4. John merges, and John releases `dev` to basinwx.com.
 
-## 3. Nothing assigned? Take the top Ready item in your area
-In the **Ready** column, take the top item labelled with one of your areas and assign yourself. Unassigned Ready items in your area are up for grabs.
+Anything visual can run at its own address, `<name>.basinwx.dev`: see [preview-a-branch](https://github.com/Bingham-Research-Center/ubair-website/blob/dev/docs/howto/preview-a-branch.md).
 
+## Five rules
+- Never push directly to `dev`, `ops` or `main`. PRs only, and only into `dev`.
+- Branch from `origin/dev`, never from someone else's PR branch.
+- basinwx.com shows only finished things. Unfinished pages show on basinwx.dev only.
+- Observations are raw SI (Celsius, m/s, Pascals). Convert only for display.
+- When you stop for the day, comment on your issue: what you did and what is next. Stuck for 30 minutes? Say what you tried, in the same place.
+
+## Who does what
 | Person | Areas |
 |---|---|
-| Derek | design, about, nav-ux, homepage |
-| Quinten | nav-ux, live-map, sports, weather |
-| Michael | roads, ops |
-
-## 4. Work on a branch, then open a PR into `dev`
-```bash
-git fetch origin && git checkout -b feature/<you>-<slug> origin/dev
-# make your change
-npm test
-git push -u origin HEAD
-gh pr create --base dev --fill
-```
-The PR template carries the checklist. Anything visual gets its own preview at `<name>.basinwx.dev`: follow [preview-a-branch](https://github.com/Bingham-Research-Center/ubair-website/blob/dev/docs/howto/preview-a-branch.md). "Finished" is defined in [[Definition of Done|Definition-of-Done]].
-
-## 5. Stuck for more than 30 minutes?
-Comment on the issue with what you tried, add the label `blocked`, and take the next Ready item. Nobody is expected to sit on a problem.
-
-## 6. End of shift: leave a comment
-On the issue you worked on, write three lines: what you did, what is next, and the preview URL if there is one. Derek's last comment is Quinten's start.
-
-## Once only
-Open the [Start-here thread](https://github.com/Bingham-Research-Center/ubair-website/discussions/257) and press **Subscribe** so the 07:00 and 14:30 posts reach you.
-
-## Where things live
-| Thing | Where |
-|---|---|
-| Tasks | [Issues](https://github.com/Bingham-Research-Center/ubair-website/issues) |
-| The board | [Project: BasinWx Winter 2026/27](https://github.com/orgs/Bingham-Research-Center/projects) |
-| Ideas not yet scheduled | [Discussions › Ideas](https://github.com/Bingham-Research-Center/ubair-website/discussions/categories/ideas) |
-| How we work | This wiki. `docs/` in the repo is for agents and deployment only. |
+| John ([@johnrobertlawson](https://github.com/johnrobertlawson)) | merges, releases, decisions; Clyfar, Ozone Alert, weather |
+| Quinten ([@QuintenBaldwin](https://github.com/QuintenBaldwin)) | navigation, live map, sports, weather pages |
+| Michael ([@MichaelJosephDavies](https://github.com/MichaelJosephDavies)) | roads, ops |
+| Derek ([@dmeanea123](https://github.com/dmeanea123)) | design, worked out together in group sessions |
+| Copilot coding agent | chores labelled `copilot-ok` |
