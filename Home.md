@@ -3,8 +3,8 @@
 This is the whole wiki. Agent and deployment docs live in [`docs/`](https://github.com/Bingham-Research-Center/ubair-website/tree/dev/docs) in the repo.
 
 ## What do I work on?
-- **The beta list:** [v1.6.0 Beta relaunch](https://github.com/Bingham-Research-Center/ubair-website/milestone/5), due Sat 15 Nov 2026. After that, [v2.0.0 Ozone season open](https://github.com/Bingham-Research-Center/ubair-website/milestone/6), due 1 Dec 2026.
-- **Your items:** [issues assigned to you](https://github.com/Bingham-Research-Center/ubair-website/issues/assigned/@me). Nothing assigned? Take an unassigned issue from the beta list in your area and assign yourself.
+- **Scheduled work** is on the [v2.0.0 Ozone season open](https://github.com/Bingham-Research-Center/ubair-website/milestone/6) and [v2.1.0](https://github.com/Bingham-Research-Center/ubair-website/milestone/9) milestones.
+- **Your items:** [issues assigned to you](https://github.com/Bingham-Research-Center/ubair-website/issues/assigned/@me). Nothing assigned? Take an unassigned issue in your area from an open milestone and assign yourself.
 - **An idea that is not scheduled** goes in the [Ideas parking lot](https://github.com/Bingham-Research-Center/ubair-website/discussions/342), not a new issue.
 
 ## How a change reaches the site
